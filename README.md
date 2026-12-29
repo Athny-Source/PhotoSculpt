@@ -1,8 +1,8 @@
-# PhotoSculpt / WastelandLens
+# G.A.R.D.E.N: Character Image Gen Concept
 
-Where Winds Meet-style photo-to-character face sculpting for Fallout 4 on G.A.R.D.E.N (custom Godot-based engine with C# modding).
+PhotoSculpt / WastelandLens: Where Winds Meet-style photo-to-character face sculpting for Fallout 4 on G.A.R.D.E.N (custom Godot-based engine with C# modding).
 
-**Status:** concept only. Nothing here is implemented, and the original brief (`reference/PhotoSculpt-WastelandLens-spec.docx`) is marked investigation and verification only.
+**Status:** concept only. The reference backend in `src/` compiles and runs a self-checking demo, but none of it is hooked into the engine yet, and the original brief (`reference/PhotoSculpt-WastelandLens-spec.docx`) is marked investigation and verification only.
 
 ## The idea
 
@@ -45,8 +45,11 @@ photo
 
 | Path | Contents |
 | --- | --- |
+| `docs/character-image-gen-concept.md` | **G.A.R.D.E.N: Character Image Gen Concept** - the backend architecture: contract, data model, pipeline math, hosting guide, test-double table, limits. |
+| `src/GardenCharacterImageGen/` | Reference backend in pure .NET: semantic vector, host contract, analysis, conform, slot binder, refine loop, presets, and a console demo with checks. Run `dotnet run -c Release`. |
 | `docs/addon-contract.md` | The six-item addon contract, slot tag vocabulary, degradation rules, and the two host shapes (explicit slots or latent face vector). |
 | `prompts/ui-concept-gemini.md` | Prompt for a Where Winds Meet-style photo-scan UI concept, using `reference/current-mock.png` as the visual reference. |
+| `concepts/` | Round 1 UI concept images (in-panel and modal variants) with review notes. |
 | `reference/PhotoSculpt-WastelandLens-spec.docx` | Original technical spec and feasibility brief. |
 | `reference/current-mock.png` | Current Vault-Tec Customization Suite mock concept. |
 
